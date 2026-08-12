@@ -1,0 +1,6 @@
+{
+  "name": "MyLinks",
+  "description": "A sophisticated file hosting and sharing platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
